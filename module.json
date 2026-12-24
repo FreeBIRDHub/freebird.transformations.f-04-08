@@ -1,0 +1,87 @@
+{
+  "module_id": "freebird.transformations.f-04-08",
+  "module_type": "cube_links",
+  "dependency_types": {
+    "references": [
+      "freebird.input-layer.eil",
+      "freebird.manual-derivations.shared",
+      "freebird.reference-definitions.shared",
+      "freebird.reference-output-layer.f-04-08"
+    ],
+    "derived_from": [
+      "freebird.configuration.finrep",
+      "freebird.input-layer.eil",
+      "freebird.manual-derivations.shared",
+      "freebird.reference-output-layer.f-04-08",
+      "freebird.semantic-integrations.f-04-08"
+    ]
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Executable SM Cubes transformations and routines for f-04-08."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_link.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_link",
+      "row_selector": "rows selected by report transformation",
+      "rows_expected": 385,
+      "rows_written": 385,
+      "sha256": "6b3212b832caa4dc7b3675656ebe527f6c24ceebf2921275dc5c1a0ccc2bf528"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_link.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "cube_structure_item_link",
+      "row_selector": "rows selected by owning cube link",
+      "rows_expected": 517,
+      "rows_written": 517,
+      "sha256": "250c9b8fb0525f4090ef5a86bae4aa9374a03bf07101ff23e4610bea55bfdfc2"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "output_file": "artefacts/smcubes_artefacts/logical_transformation_rule.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "logical_transformation_rule",
+      "row_selector": "rows selected by executable metadata ownership",
+      "rows_expected": 547,
+      "rows_written": 547,
+      "sha256": "2c7d24570b915a334128f365193d0e490b0fbcfdd1ef5eb3fc6848b3830077af"
+    },
+    {
+      "source_file": "artefacts/smcubes_artefacts/routine.csv",
+      "output_file": "artefacts/smcubes_artefacts/routine.csv",
+      "artefact_type": "smcubes_csv",
+      "semantic_type": "routine",
+      "row_selector": "rows selected by executable metadata ownership",
+      "rows_expected": 324,
+      "rows_written": 324,
+      "sha256": "45079aa8d8fcb96fddc85148a5bb893466ba5586e3268351ae582532f1060d0e"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.configuration.finrep": "v1.3.0",
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.manual-derivations.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.reference-output-layer.f-04-08": "v1.3.0",
+    "freebird.semantic-integrations.f-04-08": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.transformations.f-04-08",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.transformations.f-04-08"
+  },
+  "artefact_paths": "module"
+}
